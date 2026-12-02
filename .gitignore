@@ -1,0 +1,5 @@
+sweep
+*.exe
+.vscode/
+__pycache__/
+~$*.pptx
